@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "ans",
+            "address": "https://anisette-v3-server-hgey.onrender.com"
+        }
+    ]
+}
